@@ -1,5 +1,9 @@
+package main
+
 import (
 	"net/http"
+
+	"devops-monitor/routes"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 )
 
