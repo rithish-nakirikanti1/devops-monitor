@@ -1,6 +1,7 @@
 package main
 
 import (
+	"log"
 	"net/http"
 
 	"devops-monitor/routes"
@@ -13,5 +14,6 @@ func main() {
 	// Prometheus endpoint
 	r.Handle("/metrics", promhttp.Handler())
 
-	http.ListenAndServe(":8080", r)
+	log.Println("🚀 Server running on port 8080...")
+	log.Fatal(http.ListenAndServe(":8080", r))
 }
