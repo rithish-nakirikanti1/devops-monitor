@@ -1,6 +1,6 @@
 module devops-monitor
 
-go 1.25.0
+go 1.21
 
 require (
 	github.com/gorilla/mux v1.8.1
